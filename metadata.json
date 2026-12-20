@@ -1,0 +1,6 @@
+{
+  "name": "Fayaz Nexus Workspace",
+  "description": "Integrated business transformation, consulting, accelerator, academy, and corporate management operating system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

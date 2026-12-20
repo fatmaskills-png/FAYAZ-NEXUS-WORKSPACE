@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --brand-primary: #0B1F3A;
+  --brand-primary-hover: #132F56;
+  --brand-primary-soft: #EBF0F6;
+  --brand-accent: #B68D40;
+  --brand-accent-hover: #9E7730;
+  --brand-accent-soft: #F7F2E7;
+  --surface-canvas: #F6F7F9;
+  --surface-card: #FFFFFF;
+  --surface-subtle: #F1F3F6;
+  --border-hairline: #E2E6EC;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+}
+
+/* Optional global theme presets (used on selector & Corporate overrides) */
+[data-theme="slate-emerald"] {
+  --brand-primary: #0F2320;
+  --brand-primary-hover: #183833;
+  --brand-primary-soft: #EBF2F1;
+  --brand-accent: #1F7A63;
+  --brand-accent-hover: #16604E;
+  --brand-accent-soft: #E9F4F1;
+}
+
+[data-theme="charcoal-bronze"] {
+  --brand-primary: #1A1C20;
+  --brand-primary-hover: #2C3037;
+  --brand-primary-soft: #EFEFF1;
+  --brand-accent: #A06D43;
+  --brand-accent-hover: #855834;
+  --brand-accent-soft: #F6EFE9;
+}
+
+[data-theme="indigo-amber"] {
+  --brand-primary: #172042;
+  --brand-primary-hover: #243266;
+  --brand-primary-soft: #ECEFF7;
+  --brand-accent: #C0842A;
+  --brand-accent-hover: #9F6B1F;
+  --brand-accent-soft: #F8F1E5;
+}
+
+/* Independent Visual Identities per Workspace */
+[data-workspace="consultancy"] {
+  --brand-primary: #0B1F3A;
+  --brand-primary-hover: #14325B;
+  --brand-primary-soft: #EBF0F6;
+  --brand-accent: #B68D40;
+  --brand-accent-hover: #9C762F;
+  --brand-accent-soft: #F8F2E6;
+  --surface-canvas: #F5F7FA;
+}
+
+[data-workspace="accelerator"] {
+  --brand-primary: #0E2B26;
+  --brand-primary-hover: #174039;
+  --brand-primary-soft: #E9F2F0;
+  --brand-accent: #1B7F66;
+  --brand-accent-hover: #146350;
+  --brand-accent-soft: #E7F5F1;
+  --surface-canvas: #F4F8F7;
+}
+
+[data-workspace="academy"] {
+  --brand-primary: #1A2347;
+  --brand-primary-hover: #263366;
+  --brand-primary-soft: #ECEFF7;
+  --brand-accent: #B87D28;
+  --brand-accent-hover: #99651D;
+  --brand-accent-soft: #FBF3E4;
+  --surface-canvas: #F6F7FB;
+}
+
+[data-workspace="corporate_hq"] {
+  --brand-primary: #181D26;
+  --brand-primary-hover: #262E3C;
+  --brand-primary-soft: #EEF0F4;
+  --brand-accent: #9E6E42;
+  --brand-accent-hover: #815731;
+  --brand-accent-soft: #F6EFE8;
+  --surface-canvas: #F5F6F8;
+}
+
+html, body {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  background-color: var(--surface-canvas);
+  color: var(--text-primary);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-num {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.16);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 23, 42, 0.28);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
